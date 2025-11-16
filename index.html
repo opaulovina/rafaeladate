@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mas primeiro...</title>
+  <link rel="shortcut icon" href="./img/LEGO.ico">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="cabecalho">
+    <div class="logo">
+      <img src="./img/para-transparent.png" alt="" width="98rem">
+    </div>
+    <div id="menuToggle">☰</div>
+    <nav id="mainNav">
+      <a href="">Início</a>
+      <a href="#" id="makingofBtn">Making Of</a>
+      <a href="#" id="ollgBtn">One Less Lonely Girl</a>
+    </nav>
+  </header>
+
+  <section class="banner">
+    <div class="conteudo">
+      <p class="titulo">Rafaela e Paulo</p>
+      <p class="detalhes">
+        <span><strong>14 de Novembro — O INÍCIO</strong></span>
+        <span class="stars">
+          <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+          <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+          <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+          <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+          <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+        </span>
+      <p class="descricao" id="descricaoCurta">
+        Se perguntarem o que é o amor pra mim... <span id="expandirDescricao">ver mais</span>
+      </p>
+
+      <p class="descricao" id="descricaoCompleta" style="display: none;">
+        Se pergunterem o que é o amor pra mim, eu não saberei responder. Mesmo sendo um grande admirador do amor
+        romântico, ainda não sei definir o que é o amor. Mas, desde o momento em que você chegou, eu sei que o amor
+        nasceu dentro de mim. Eu sei que o amor é você. Não sei explicar, mas sei sentir — e amar você é diferente, é
+        leve, é apaixonante te amar. O amor é uma das mais belas dádivas que Deus pôde conceder a nós humanos, e eu
+        tenho a honra de te amar e ter o seu amor. A minha maior certeza, Rafaela, é que eu quero passar o resto da
+        minha vida com você. E farei o possível para que esse sonho se concretize, sempre te honrando. Pois eu não
+        apenas te desejo, eu te amo, com todo meu coração!
+      </p>
+
+      <div class="botoes">
+        <button><i class="fa-regular fa-circle-play"></i> <em>Iniciar</em></button>
+      </div>
+      </p>
+    </div>
+  </section>
+
+  <div id="videoContainer" class="video-overlay">
+    <div class="video-box">
+      <div class="video-wrapper">
+        <video id="videoPrincipal" preload="metadata" playsinline>
+          <source src="https://drive.google.com/uc?export=download&id=1XK2rYSw8aQupovYIY6HscFjA0UQND9m2"
+            type="video/mp4">
+          Seu navegador não suporta vídeos.
+        </video>
+
+        <button id="playButton" class="play-button">▶</button>
+
+        <div class="custom-controls">
+          <input type="range" id="progressBar" value="0" min="0" max="100">
+          <div class="controls-buttons">
+            <button id="muteBtn"><i class="fa-solid fa-volume-high"></i></button>
+            <button id="fullscreenBtn"><i class="fa-solid fa-expand"></i></button>
+            <button id="closeBtn" class="close-btn">×</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="makingOfContainer" class="video-overlay">
+    <div class="video-box">
+      <span class="close-btn">&times;</span>
+      <video id="videoMakingOf" controls>
+        <source src="https://drive.google.com/uc?export=download&id=15D1BP47Vl6Zlo4-WpxUmmrjB8kjQHz48" type="video/mp4">
+        Seu navegador não suporta vídeos.
+      </video>
+    </div>
+  </div>
+
+  <div id="OLLGContainer" class="video-overlay">
+    <div class="video-box">
+      <div class="video-wrapper" id="wrapperOLLG">
+        <video id="videoOLLG" preload="metadata" playsinline>
+          <source src="https://drive.google.com/uc?export=download&id=10YQX5IvlcJAKOUVR7z8SFNONrKNkarox"
+            type="video/mp4">
+        </video>
+
+        <button class="play-button btn-ollg">▶</button>
+
+        <div class="custom-controls">
+          <input type="range" class="progressBar" value="0" min="0" max="100">
+          <div class="controls-buttons">
+            <button class="muteBtn"><i class="fa-solid fa-volume-high"></i></button>
+            <button class="fullscreenBtn"><i class="fa-solid fa-expand"></i></button>
+            <button class="close-btn close-ollg">×</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p class="frase">
+      "Eu nunca encontrei um trevo de 4 folhas, mas encontrei a Rafaela. A sorte vem de formas diferentes mesmo."
+    </p>
+    <p class="autoral">
+      Para Rafaela Fontenelle; Feito por Paulo Vinícius &copy; 2025
+    </p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
